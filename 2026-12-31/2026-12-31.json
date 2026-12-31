@@ -1,0 +1,685 @@
+{
+  "hero_headline": "今日多源资讯汇总（AI 总摘要暂不可用）",
+  "daily_overview": "已抓取 541 篇资讯。模型返回的总摘要为空或格式不完整，因此本次保留完整信源列表，暂不提供 AI 总览。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "降级输出：可稍后重试以补充 AI 总摘要。",
+  "keywords": [],
+  "trading": {
+    "market_overview": "美股方面，本批美股标的多数呈空头排列：VOO 与 SPY 的 SMA50 均已下穿 SMA200 形成死叉，RSI14 同为 47.6，距 52 周高约 -7.4%，处中性偏弱区间；半导体链 SNDK（距高 -71.07%）、NBIS（-71.27%）、MU（5 日 -10.79%）、INTC、NVDA 均线空头排列，仅 TSLA、META、AMZN 维持多头排列，AMD 与 AAPL 处中性，CRM 的 RSI14 23.4 为最极端超卖读数。加密方面，恐慌贪婪指数 19 处极度恐慌，总市值 1.84T 美元、24 小时 -1.1%，BTC 主导率 54.7%、ETH 10.8%，整体风险偏好收缩。本批输入未含中概股标的，中概技术面仅能经由美元与美债收益率间接观察。商品外汇方面，黄金 3603.2 美元 MACD 死叉且空头排列，WTI 原油单日 +6.43% 但仍居 SMA50/200 下方，美元指数 RSI14 71.6 超买并站上全部均线，美元/人民币 RSI14 30.3 逼近 52 周低位。宏观端 10Y 美债收益率 5.18%、RSI 68.6 多头排列，VIX 17.88 五日 +14.03%。",
+    "watchlist": [
+      {
+        "symbol": "DXY",
+        "display_name": "美元指数(DX-Y.NYB)",
+        "stance": "偏上行",
+        "rationale": "现价 107.18 高于 SMA20 105.89、SMA50 104.08 与 SMA200 100.99，呈标准多头排列；MACD 0.80 上穿信号线 0.78 形成金叉，距 52 周高点仅 -0.13%。RSI14 71.6 已进入超买区，1 日 +0.17%、5 日 +0.77%，动量偏强但短线读数过热。"
+      },
+      {
+        "symbol": "META",
+        "display_name": "Meta",
+        "stance": "偏上行",
+        "rationale": "现价 698.16 高于 SMA20 686.97、SMA50 649.08 与 SMA200 631.43，均线呈多头排列；MACD 20.86 略高于信号 20.44，RSI14 54.6 位于中枢上方。虽 1 日 -1.00%、5 日 -4.39% 出现短线回调，但中期均线结构与动量仍维持偏多形态。"
+      },
+      {
+        "symbol": "CRM",
+        "display_name": "Salesforce",
+        "stance": "中性",
+        "rationale": "RSI14 报 23.4 处超卖区，为全部样本最低；MACD -11.73 已上穿信号 -12.56 形成金叉，但价格 150.70 低于 SMA50 194.28 与 SMA200 194.94，SMA50 下穿 SMA200 死叉、空头排列成立，距 52 周低仅约 3%。超卖修复信号与中期下行趋势并存，方向未明。"
+      },
+      {
+        "symbol": "MU",
+        "display_name": "Micron",
+        "stance": "偏下行",
+        "rationale": "现价 687.84 低于 SMA20 746.89、SMA50 760.91 与 SMA200 815.59，空头排列完整；SMA50 下穿 SMA200 死叉，MACD -8.49 位于信号 -2.10 下方构成 MACD 死叉。5 日 -10.79%、1 日 -1.49%，RSI14 42.2 弱于中枢，距 52 周高 -45.19%，下行动量占优。"
+      },
+      {
+        "symbol": "CL=F",
+        "display_name": "WTI 原油期货",
+        "stance": "中性",
+        "rationale": "单日 +6.43% 报 81.27，重回 SMA20 80.61 上方，MACD -1.63 与信号 -1.88 差距收敛；但价格仍低于 SMA50 86.57 与 SMA200 89.21，空头排列未被破坏，5 日累计 -0.02%，RSI14 48.4 居中。短线急拉与中期下行结构并存。"
+      }
+    ],
+    "risk_caveat": "以上内容均为公开行情数据计算所得技术指标读数的客观描述，不构成投资建议；过去走势不代表未来表现，金叉、死叉或超买超卖读数亦可能失效，仅供技术指标解读参考。",
+    "tickers": [
+      {
+        "symbol": "VOO",
+        "displayName": "Vanguard S&P 500 ETF",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "PCX",
+        "currentPrice": 665.25,
+        "pct1Day": -0.8362378848132672,
+        "pct5Day": -1.5013569091209777,
+        "pct52WeekHigh": -7.407407407407411,
+        "pct52WeekLow": 15.00363032880406,
+        "sma20": 663.7545013427734,
+        "sma50": 676.4255993652343,
+        "sma200": 678.8764501953125,
+        "rsi14": 47.56221168772956,
+        "macd": -0.10149899509588067,
+        "macdSignal": -2.4331136748656284,
+        "macdHistogram": 2.3316146797697477,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "death-cross",
+            "label": "死叉(SMA50↓SMA200)",
+            "daysAgo": 2
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "SPY",
+        "displayName": "SPDR S&P 500 ETF",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "PCX",
+        "currentPrice": 723.52,
+        "pct1Day": -0.8346905160060357,
+        "pct5Day": -1.4868474490913188,
+        "pct52WeekHigh": -7.433279598782019,
+        "pct52WeekLow": 14.975845410628022,
+        "sma20": 721.8905029296875,
+        "sma50": 735.757998046875,
+        "sma200": 738.3370495605469,
+        "rsi14": 47.57437411725795,
+        "macd": -0.1542875179695784,
+        "macdSignal": -2.704631738947369,
+        "macdHistogram": 2.5503442209777907,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "death-cross",
+            "label": "死叉(SMA50↓SMA200)",
+            "daysAgo": 2
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "SNDK",
+        "displayName": "SanDisk",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 85.15,
+        "pct1Day": -0.4675663792972686,
+        "pct5Day": -2.4795308719817015,
+        "pct52WeekHigh": -71.0668401863411,
+        "pct52WeekLow": 179.1803278688525,
+        "sma20": 89.78324966430664,
+        "sma50": 106.68657485961914,
+        "sma200": 162.25222141265868,
+        "rsi14": 40.88302846022113,
+        "macd": -5.590060467000313,
+        "macdSignal": -6.916765142823114,
+        "macdHistogram": 1.3267046758228007,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "MU",
+        "displayName": "Micron",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 687.841,
+        "pct1Day": -1.4864900946148973,
+        "pct5Day": -10.789337138105699,
+        "pct52WeekHigh": -45.19195219123506,
+        "pct52WeekLow": 133.27714847724343,
+        "sma20": 746.8870666503906,
+        "sma50": 760.913427734375,
+        "sma200": 815.5869581604004,
+        "rsi14": 42.24689082273965,
+        "macd": -8.487001419718354,
+        "macdSignal": -2.1032602883669593,
+        "macdHistogram": -6.383741131351394,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "death-cross",
+            "label": "死叉(SMA50↓SMA200)",
+            "daysAgo": 9
+          },
+          {
+            "type": "macd-bear-cross",
+            "label": "MACD 死叉",
+            "daysAgo": 1
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "displayName": "Nvidia",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 135.105,
+        "pct1Day": -1.1450926976751272,
+        "pct5Day": -4.051557174567666,
+        "pct52WeekHigh": -44.48576241936147,
+        "pct52WeekLow": 14.253699788583502,
+        "sma20": 134.69425582885742,
+        "sma50": 160.98650360107422,
+        "sma200": 197.19452590942382,
+        "rsi14": 42.709213346319984,
+        "macd": -5.518082123069291,
+        "macdSignal": -8.038401052865495,
+        "macdHistogram": 2.520318929796204,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "NBIS",
+        "displayName": "Nebius",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 86.135,
+        "pct1Day": -2.3412664622357875,
+        "pct5Day": -9.62647969112918,
+        "pct52WeekHigh": -71.27492829987328,
+        "pct52WeekLow": 17.158596300326458,
+        "sma20": 94.5720001220703,
+        "sma50": 114.62810043334962,
+        "sma200": 179.06665031433104,
+        "rsi14": 39.93585241267761,
+        "macd": -6.776066976974292,
+        "macdSignal": -7.983417316992844,
+        "macdHistogram": 1.207350340018552,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "displayName": "AMD",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 463.49,
+        "pct1Day": -2.0209254919487893,
+        "pct5Day": -4.948524539357423,
+        "pct52WeekHigh": -29.616412561501548,
+        "pct52WeekLow": 146.24907023695675,
+        "sma20": 460.02400360107424,
+        "sma50": 480.1214013671875,
+        "sma200": 463.64595054626466,
+        "rsi14": 48.38132251215601,
+        "macd": 1.3233369089119265,
+        "macdSignal": -1.8740471637116776,
+        "macdHistogram": 3.197384072623604,
+        "trend": "neutral",
+        "rsiState": "normal",
+        "signals": []
+      },
+      {
+        "symbol": "INTC",
+        "displayName": "Intel",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 55.949,
+        "pct1Day": -1.0977544602692264,
+        "pct5Day": -3.5362068965517275,
+        "pct52WeekHigh": -60.69617140850018,
+        "pct52WeekLow": 48.17002118644068,
+        "sma20": 56.59294471740723,
+        "sma50": 62.07797782897949,
+        "sma200": 89.04444442749023,
+        "rsi14": 44.6968472789589,
+        "macd": -1.5183347085342476,
+        "macdSignal": -2.2291037776418596,
+        "macdHistogram": 0.7107690691076121,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "CRM",
+        "displayName": "Salesforce",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NYQ",
+        "currentPrice": 150.7,
+        "pct1Day": -1.4710670108764965,
+        "pct5Day": -2.0156066256478486,
+        "pct52WeekHigh": -43.82525068028479,
+        "pct52WeekLow": 2.99343903772553,
+        "sma20": 163.55950164794922,
+        "sma50": 194.28280029296874,
+        "sma200": 194.9372003173828,
+        "rsi14": 23.405551747592597,
+        "macd": -11.72671814737069,
+        "macdSignal": -12.560798545620619,
+        "macdHistogram": 0.8340803982499292,
+        "trend": "bearish",
+        "rsiState": "oversold",
+        "signals": [
+          {
+            "type": "death-cross",
+            "label": "死叉(SMA50↓SMA200)",
+            "daysAgo": 0
+          },
+          {
+            "type": "macd-bull-cross",
+            "label": "MACD 金叉",
+            "daysAgo": 4
+          },
+          {
+            "type": "rsi-oversold",
+            "label": "RSI 超卖"
+          },
+          {
+            "type": "near-52w-low",
+            "label": "接近 52 周低"
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "GOOG",
+        "displayName": "Alphabet",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 276.13,
+        "pct1Day": -0.8118159881889245,
+        "pct5Day": -3.281961471103329,
+        "pct52WeekHigh": -31.73041263876184,
+        "pct52WeekLow": 7.9370663539529,
+        "sma20": 277.5850006103516,
+        "sma50": 284.84660095214844,
+        "sma200": 330.8497494506836,
+        "rsi14": 45.4658321125297,
+        "macd": -1.250452763465887,
+        "macdSignal": -2.5234945292448816,
+        "macdHistogram": 1.2730417657789945,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "displayName": "Apple",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 337.7,
+        "pct1Day": -0.6706308937732883,
+        "pct5Day": -1.3813020988087634,
+        "pct52WeekHigh": -6.410220879638611,
+        "pct52WeekLow": 38.731410730424784,
+        "sma20": 340.9240020751953,
+        "sma50": 345.6274017333984,
+        "sma200": 314.07160049438477,
+        "rsi14": 44.445858718345434,
+        "macd": -1.5309277162876356,
+        "macdSignal": -1.850843382278516,
+        "macdHistogram": 0.3199156659908804,
+        "trend": "neutral",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "macd-bull-cross",
+            "label": "MACD 金叉",
+            "daysAgo": 4
+          }
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "displayName": "Tesla",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 385.785,
+        "pct1Day": -0.4528586742595423,
+        "pct5Day": -2.0899927017119198,
+        "pct52WeekHigh": -15.829951564340872,
+        "pct52WeekLow": 29.727957495460366,
+        "sma20": 379.5297485351563,
+        "sma50": 384.6578985595703,
+        "sma200": 378.7294239807129,
+        "rsi14": 51.4084679976062,
+        "macd": 1.5195475710355026,
+        "macdSignal": 0.36834795787563074,
+        "macdHistogram": 1.1511996131598718,
+        "trend": "bullish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "above-sma50-sma200",
+            "label": "多头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "ORCL",
+        "displayName": "Oracle",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NYQ",
+        "currentPrice": 110.7,
+        "pct1Day": -2.3981645325842122,
+        "pct5Day": -6.043116375204841,
+        "pct52WeekHigh": -55.76423576423577,
+        "pct52WeekLow": 19.973989378996432,
+        "sma20": 109.21399993896485,
+        "sma50": 115.52540023803711,
+        "sma200": 147.1951000213623,
+        "rsi14": 46.9780697191322,
+        "macd": 0.7289856010715283,
+        "macdSignal": -0.08069837427803372,
+        "macdHistogram": 0.809683975349562,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "META",
+        "displayName": "Meta",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 698.16,
+        "pct1Day": -0.996894796731098,
+        "pct5Day": -4.390453834377421,
+        "pct52WeekHigh": -10.47164730322383,
+        "pct52WeekLow": 34.194441240918,
+        "sma20": 686.9739959716796,
+        "sma50": 649.0753979492188,
+        "sma200": 631.4285473632813,
+        "rsi14": 54.63444327335635,
+        "macd": 20.864397791400734,
+        "macdSignal": 20.44246730760051,
+        "macdHistogram": 0.42193048380022447,
+        "trend": "bullish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "above-sma50-sma200",
+            "label": "多头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "displayName": "Amazon",
+        "group": "us-equity",
+        "currency": "USD",
+        "exchangeName": "NMS",
+        "currentPrice": 269.25,
+        "pct1Day": -0.9527649988161866,
+        "pct5Day": -1.4602511993037828,
+        "pct52WeekHigh": -6.2499999999999964,
+        "pct52WeekLow": 37.37244897959184,
+        "sma20": 262.25449600219724,
+        "sma50": 258.88379821777346,
+        "sma200": 252.11324951171875,
+        "rsi14": 56.92960723003194,
+        "macd": 4.350441978351796,
+        "macdSignal": 3.1680173111435885,
+        "macdHistogram": 1.1824246672082075,
+        "trend": "bullish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "above-sma50-sma200",
+            "label": "多头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "GC=F",
+        "displayName": "黄金期货",
+        "group": "commodity-fx",
+        "currency": "USD",
+        "exchangeName": "CMX",
+        "currentPrice": 3603.2,
+        "pct1Day": 1.9696598488865145,
+        "pct5Day": -0.4255816404311919,
+        "pct52WeekHigh": -35.49819197307651,
+        "pct52WeekLow": 5.196776830550041,
+        "sma20": 3685.9500244140627,
+        "sma50": 3802.8419970703126,
+        "sma200": 4251.196491699218,
+        "rsi14": 42.61925590506869,
+        "macd": -62.56935023691358,
+        "macdSignal": -59.80576884286544,
+        "macdHistogram": -2.7635813940481384,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "macd-bear-cross",
+            "label": "MACD 死叉",
+            "daysAgo": 3
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "displayName": "WTI 原油期货",
+        "group": "commodity-fx",
+        "currency": "USD",
+        "exchangeName": "NYM",
+        "currentPrice": 81.27,
+        "pct1Day": 6.4300672477768686,
+        "pct5Day": -0.024604398206529383,
+        "pct52WeekHigh": -31.980247740207574,
+        "pct52WeekLow": 45.749641319942604,
+        "sma20": 80.60799980163574,
+        "sma50": 86.56620010375977,
+        "sma200": 89.2072501373291,
+        "rsi14": 48.429891723248275,
+        "macd": -1.6336533403787854,
+        "macdSignal": -1.8826209163377579,
+        "macdHistogram": 0.24896757595897245,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "USDCNY=X",
+        "displayName": "美元 / 人民币",
+        "group": "commodity-fx",
+        "currency": "CNY",
+        "exchangeName": "CCY",
+        "currentPrice": 6.6536,
+        "pct1Day": -0.7695548799359179,
+        "pct5Day": -0.7695548799359179,
+        "pct52WeekHigh": -4.901021939541202,
+        "pct52WeekLow": 0.0842358604091497,
+        "sma20": 6.687295126914978,
+        "sma50": 6.676086053848267,
+        "sma200": 6.746134994029998,
+        "rsi14": 30.34351263687269,
+        "macd": 0.00510426531085173,
+        "macdSignal": 0.007160503714897299,
+        "macdHistogram": -0.002056238404045569,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "macd-bear-cross",
+            "label": "MACD 死叉",
+            "daysAgo": 0
+          },
+          {
+            "type": "near-52w-low",
+            "label": "接近 52 周低"
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "^VIX",
+        "displayName": "VIX 恐慌指数",
+        "group": "macro",
+        "currency": "USD",
+        "exchangeName": "CXI",
+        "currentPrice": 17.88,
+        "pct1Day": 6.302023331795654,
+        "pct5Day": 14.030610025549706,
+        "pct52WeekHigh": -55.333499875093686,
+        "pct52WeekLow": 29.565217391304333,
+        "sma20": 19.875499868392943,
+        "sma50": 21.228999919891358,
+        "sma200": 18.48689999580383,
+        "rsi14": 45.94393078003201,
+        "macd": -1.6555897837160245,
+        "macdSignal": -1.2275087911642202,
+        "macdHistogram": -0.4280809925518043,
+        "trend": "neutral",
+        "rsiState": "normal",
+        "signals": []
+      },
+      {
+        "symbol": "^TNX",
+        "displayName": "10Y 美债收益率 (%)",
+        "group": "macro",
+        "currency": "USD",
+        "exchangeName": "CGI",
+        "currentPrice": 5.179,
+        "pct1Day": 2.4327484502085794,
+        "pct5Day": 3.003184680515308,
+        "pct52WeekHigh": -3.448918717375086,
+        "pct52WeekLow": 30.915065722952484,
+        "sma20": 4.990500044822693,
+        "sma50": 4.985800018310547,
+        "sma200": 4.719344990253449,
+        "rsi14": 68.55996015284504,
+        "macd": 0.027778040965221074,
+        "macdSignal": 0.005460005228071083,
+        "macdHistogram": 0.02231803573714999,
+        "trend": "bullish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "above-sma50-sma200",
+            "label": "多头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "displayName": "美元指数 DXY",
+        "group": "macro",
+        "currency": "USD",
+        "exchangeName": "NYB",
+        "currentPrice": 107.184,
+        "pct1Day": 0.17196261682242758,
+        "pct5Day": 0.7652507590483467,
+        "pct52WeekHigh": -0.12951557448076909,
+        "pct52WeekLow": 12.175824175824177,
+        "sma20": 105.8922004699707,
+        "sma50": 104.08308044433593,
+        "sma200": 100.98512027740479,
+        "rsi14": 71.61739535954916,
+        "macd": 0.7974771400987777,
+        "macdSignal": 0.7783163033207842,
+        "macdHistogram": 0.019160836777993517,
+        "trend": "bullish",
+        "rsiState": "overbought",
+        "signals": [
+          {
+            "type": "macd-bull-cross",
+            "label": "MACD 金叉",
+            "daysAgo": 1
+          },
+          {
+            "type": "rsi-overbought",
+            "label": "RSI 超买"
+          },
+          {
+            "type": "near-52w-high",
+            "label": "接近 52 周高"
+          },
+          {
+            "type": "above-sma50-sma200",
+            "label": "多头排列"
+          }
+        ]
+      }
+    ],
+    "crypto_fear_greed": {
+      "value": 19,
+      "classification": "Extreme Fear",
+      "classificationCn": "极度恐慌",
+      "timestamp": "2026-12-31T00:00:00.000Z"
+    },
+    "crypto_global": {
+      "totalMarketCapUsd": 1840261457719.8423,
+      "total24hVolumeUsd": 72130356015.51115,
+      "marketCapChangePct24h": -1.0977256461744462,
+      "btcDominance": 54.71620061337944,
+      "ethDominance": 10.76543396814397,
+      "activeCryptocurrencies": 20502
+    },
+    "generated_at": "2026-12-31T15:42:40.574Z"
+  }
+}
